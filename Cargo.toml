@@ -1,0 +1,14 @@
+[package]
+name = "project-rustorrent"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+hex = "0.4.3"
+hex-literal = "1.1.0"
+rand = "0.10.1"
+reqwest = "0.13.4"
+serde = { version = "1.0.228", features = ["derive", "serde_derive"] }
+serde_json = "1.0.150"
+sha1 = "0.11.0"
+tokio = { version = "1.52.3", features = ["full"] }
